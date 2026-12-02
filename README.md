@@ -6,13 +6,13 @@ The notebook automatically downloads its pinned wheel, checks SHA256, and instal
 
 ## Current Runtime
 
-[Download the analysis wheel](https://github.com/prameshsharma25/amyloid-notebook-packages/releases/download/runtime-475085313346/amyloid_candidates-0.1.0.dev0+g475085313346-py3-none-any.whl)
+[Download the analysis wheel](https://github.com/prameshsharma25/amyloid-notebook-packages/releases/download/runtime-341fb3e51500/amyloid_candidates-0.1.0.dev0+g341fb3e51500-py3-none-any.whl)
 
-Source: `DevlinaC/Amyloid_Candidates`, commit `4750853133463177fb3141d0b54a2750c8fdabab`.
+Source: `DevlinaC/Amyloid_Candidates`, commit `341fb3e51500fc2c4f3ea5d24b094e3eb52a1a2b`.
 
-SHA256: `e7452d45c4e7bf8fc013ebe5c060faed081b34d855c00e2ec11ab4841752f18f`.
+SHA256: `bba4616134a05cb32ee5632fb559cb60db6a1fa61c1c6170fd19d59dc40f24b9`.
 
-The review viewer uses the heading Candidate Review without a target-name prefix. Earlier versioned releases remain available for older notebooks.
+Candidate Review and Structure Viewer use separate linked cells, with previous/next structure navigation. Earlier versioned releases remain available for older notebooks.
 
 ## Licensing
 
